@@ -1,0 +1,15 @@
+.header{
+    background-color: #05054C;
+    color: white;
+    text-align: center;
+    font-weight: bolder;
+    height: 50px;
+    padding:20px;
+    padding-top: 30px;
+    font-size: 1.5em;
+    box-shadow: 0 4px 6px rgba(0,0,0, 0.2);
+    width:500px;
+    margin: 0 auto;
+    border-radius: 10px;
+
+}
